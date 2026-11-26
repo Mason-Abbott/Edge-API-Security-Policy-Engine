@@ -1,0 +1,10 @@
+*.class
+*.o
+*.elf
+*.bin
+*.tar
+*.tar.gz
+.DS_Store
+.vscode/
+.idea/
+a.out
